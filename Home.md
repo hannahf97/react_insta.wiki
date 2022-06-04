@@ -1,1 +1,2 @@
-Welcome to the react_insta wiki!
+## 인스타 만들기
+
